@@ -76,7 +76,7 @@ const Footer = ({ darkMode }: any) => {
           <ul className="space-y-3 text-gray-400">
             <li>Email: travel@gmail.com</li>
             <li>Phone: +91 9876543210</li>
-            <li>Location: Delhi, India</li>
+            <li>Location: kashmir india </li>
           </ul>
         </div>
       </div>
